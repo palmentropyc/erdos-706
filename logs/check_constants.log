@@ -1,0 +1,37 @@
+-- the pattern
+ok    sqrt(3)/4 < h < 1/2: the hexagon cuts six caps off the disc and its corners lie outside
+ok    lattice separation in one of the three directions
+      density in [0.229364731527827156721986202835691911013188493, 0.229364731527827156721986202835691912320429473]  1/density in [4.35986820353275309117474165591023420837021092, 4.3598682035327530911747416559102342332188758]
+ok    A: 1/density < 435987/100000
+      rational lower bound for the density: 0.229364731528
+ok    B: 1/density < 435987/100000
+ok    A and B agree on the area
+-- Theorem 2, all r >= 1
+      rho in [4.09382080846040200369258814194847104335693433, 4.09382080846040200369258814194847106668902783]  c = s rho/sqrt 3 in [4.64568851946987479034752016796545380254779531, 4.64568851946987479034752016796545382902553005]
+ok    A: c < 4.65, so m < 4.65 (r+1) + 1 <= 5 r + 6
+ok    B: c < 4.65
+ok    eta < h for every r >= 1
+ok    the rounding +1 is absorbed: (6-2e) ln 11 * 4 > 1
+-- L(11) < 7^11
+      eta = 1/200, m = 227, density of the shrunk pattern in [0.224720564688333659806959418911399940405744485, 0.224720564688333659806959418911399941969855088]
+      N <= [1617139293.00622051435219886437804396003582864, 1617139293.00622051435219886437804396003582864]    7^11 = 1977326743
+ok    the shrunk hexagon still cuts six disjoint caps off the shrunk disc
+ok    A: L(11) < 7^11
+ok    B: L(11) < 7^11 (bound 1617139293)
+-- L(r) < 5^r for r >= 60, from Theorem 2
+ok    value at r = 60: [0.554859186578131752437746880671222806164723388, 0.554859186578131752437746880671222806164723388]
+ok    the bound divided by 5^r decreases from r = 60 on
+-- the interval for the growth rate
+ok    1/0.2470 > 4.0485
+-- best value of the simple bound for some r (eta optimised on a grid; display only)
+      r =   2   bound^(1/r) = 18.8538
+      r =   5   bound^(1/r) = 9.8270
+      r =  10   bound^(1/r) = 7.1099
+      r =  11   bound^(1/r) = 6.8702
+      r =  12   bound^(1/r) = 6.6714
+      r =  15   bound^(1/r) = 6.2347
+      r =  20   bound^(1/r) = 5.7973
+      r =  30   bound^(1/r) = 5.3546
+      r =  50   bound^(1/r) = 4.9898
+      r = 100   bound^(1/r) = 4.7008
+ALL CONSTANT CHECKS PASSED

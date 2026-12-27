@@ -1,0 +1,11 @@
+ok    r = 1: 34 translates cover all 225^1 net points (attempt 1)
+ok     distances (1.0,): uncoloured or monochromatic pairs [0, 0, 0], colours seen 13
+ok     distances (3.7,): uncoloured or monochromatic pairs [0, 0, 0], colours seen 13
+ok    r = 2: 367 translates cover all 529^2 net points (attempt 1)
+ok     distances (1.0, 1.7321): uncoloured or monochromatic pairs [0, 0, 0, 0, 0], colours seen 121
+ok     distances (1.0, 1.01): uncoloured or monochromatic pairs [0, 0, 0, 0, 0], colours seen 126
+ok     distances (1.0, 57.3): uncoloured or monochromatic pairs [0, 0, 0, 0, 0], colours seen 123
+ok    r = 3: 3545 translates cover all 289^3 net points (attempt 1)
+ok     distances (1.0, 2.0, 3.0): uncoloured or monochromatic pairs [0, 0, 0, 0, 0, 0, 0], colours seen 402
+ok     distances (1.0, 1.4142, 40.0): uncoloured or monochromatic pairs [0, 0, 0, 0, 0, 0, 0], colours seen 558
+ALL COVERING CHECKS PASSED
